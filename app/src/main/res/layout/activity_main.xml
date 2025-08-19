@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F9F6"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <!-- App Image/Logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/ic_iponique_logo"
+        android:contentDescription="Iponique Logo"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Iponique"
+        android:textSize="20sp"
+        android:textColor="#2E7D32"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/subtitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Simple. Smart. Savings."
+        android:textSize="16sp"
+        android:textColor="#2E7D32"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Get Started Button -->
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="GET STARTED"
+        android:textAllCaps="true"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="20dp"
+        android:padding="12dp"
+        android:backgroundTint="#2E7D32"/>
+
+    <!-- Sign In Text -->
+    <TextView
+        android:id="@+id/signInText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SIGN IN"
+        android:textSize="14sp"
+        android:textColor="#2E7D32"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
